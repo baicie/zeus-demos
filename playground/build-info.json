@@ -1,0 +1,133 @@
+{
+  "schema": "zeus.build-info/v1",
+  "products": [
+    "native-lab",
+    "webc-studio"
+  ],
+  "coreCommit": "c508b035b0bad86d0a587755c36778937608a1ee",
+  "uiCommit": "56ae16497e242dc93e09cdd25598af5c787fb1da",
+  "version": "0.2.0-rc.8",
+  "builtAt": "2026-12-02T01:16:45.507Z",
+  "artifactDigest": "sha256:2d83d99ffb3b698f922dd9a79256ce32749f08f9d11cc80fa04bcaa7d48c8f9d",
+  "files": [
+    {
+      "path": "assets/babel-B9CkjCoO.js",
+      "sha256": "92e586810da75264902fbf35c12e43e87c44674c6d09bd0f24c47a99d73d0dd6",
+      "bytes": 2226553
+    },
+    {
+      "path": "assets/browser-BvGt_LFQ.js",
+      "sha256": "0e7ca8a9ec75e6fc072fd64c91fc6b8c2931dba4a0e2e5e4bf709eeea04a9bdb",
+      "bytes": 8769
+    },
+    {
+      "path": "assets/code-editor-impl-Df1aunW3.js",
+      "sha256": "a8cff512dc091faedb81c2843224ab1ae68342a87af99f02088dd1910d067f08",
+      "bytes": 92184
+    },
+    {
+      "path": "assets/dist-BWYwdcSM.js",
+      "sha256": "f4bd64f878438e9eef7323a58f430252f5166c10f14c37718275249c314d3dfc",
+      "bytes": 449390
+    },
+    {
+      "path": "assets/highlight-DsBzuaGu.js",
+      "sha256": "3c6ba18826add40f83659fd9c05bbb0709eba845b4b48b4b6380203c08472361",
+      "bytes": 1482
+    },
+    {
+      "path": "assets/host-CNSViRh2.js",
+      "sha256": "9b9e4cfe486523bd35f5328b2d6446302e010d42e9f4852b7091fe48fef25c91",
+      "bytes": 1878
+    },
+    {
+      "path": "assets/main-CCQymRZF.js",
+      "sha256": "d78ccd10b148d5e59aa5e3914a2f09962594d366918d3fb673755525ba554078",
+      "bytes": 140344
+    },
+    {
+      "path": "assets/main-CuwJKVTp.css",
+      "sha256": "fc0b6225db04cc567240f768c7ed7106516c71f8f43d7451491d9309cc981521",
+      "bytes": 19139
+    },
+    {
+      "path": "assets/playground-engine.esm-bundler-D5YTO-A7.js",
+      "sha256": "8c7b7d6e40af57f51d85d5aea103077875904b02c3c9c6dc4a7671a6087988d9",
+      "bytes": 457692
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "bytes": 726
+    },
+    {
+      "path": "assets/runtime-dom.esm-bundler-CsnKbWja.js",
+      "sha256": "8290c9d7c9056a1132612accda66d5c4af86e9217f0f12ea4aab2631faa77337",
+      "bytes": 84114
+    },
+    {
+      "path": "assets/sandbox-DDZpAgHL.js",
+      "sha256": "c1d3bf7c3d286c8f8d0d6d288b66f92931747d5d9ac6a1bbdf0757c75042555d",
+      "bytes": 108615
+    },
+    {
+      "path": "assets/vendor-react-QM6JvwkV.js",
+      "sha256": "e525cd74375d3c677d840e2277083a0db821607e9934ba54f09eee94202c8c75",
+      "bytes": 218382
+    },
+    {
+      "path": "assets/vendor-vue-pDxPV48y.js",
+      "sha256": "c1e96281d825f3cf52125de7c25d7ec607cbd917fd5297695fda02bbae9d7ce6",
+      "bytes": 63712
+    },
+    {
+      "path": "assets/worker-UEdqh7sb.js",
+      "sha256": "46a6576bca2b29bc69db4e6907922c21eadf6621c52850a115a0968beaddbe96",
+      "bytes": 1375
+    },
+    {
+      "path": "assets/zeus-compiler-C99dSJ1y.wasm",
+      "sha256": "8974a4212788647cf6234d6ddf0231c260bdfd790a572f9e210f09ed2e93cb2f",
+      "bytes": 1551706
+    },
+    {
+      "path": "host.html",
+      "sha256": "0baceca8833d29c47b606810b0a6fbd1c2fdeefdb44d6bf655008078703af006",
+      "bytes": 819
+    },
+    {
+      "path": "index.html",
+      "sha256": "14803acc31b203aa16686a82bb09b470061f2cb0865e0c8324bd595b570d487a",
+      "bytes": 1745
+    },
+    {
+      "path": "sandbox.html",
+      "sha256": "840655e48c900a305cf5dcd3dacd7d6a1d3456f8ea9b77f6738cff9435cae645",
+      "bytes": 1243
+    },
+    {
+      "path": "webc.html",
+      "sha256": "dbe9e7b1662a821921cf2827bf92824ed730b965cec3de06430c8698c42d2681",
+      "bytes": 1741
+    }
+  ],
+  "product": "playground",
+  "app": {
+    "repository": "baicie/zeus-ecosystem",
+    "commit": "27cb04fd1575f58db3c62146e0af1e93b3d1f3ed"
+  },
+  "core": {
+    "version": "0.2.0-rc.8",
+    "commit": "c508b035b0bad86d0a587755c36778937608a1ee",
+    "tag": "v0.2.0-rc.8"
+  },
+  "ui": {
+    "version": "0.2.0-rc.8",
+    "commit": "56ae16497e242dc93e09cdd25598af5c787fb1da",
+    "tag": "v0.2.0-rc.8"
+  },
+  "lockfileSha256": "0af7752991d06233a2b067356aa1d83767b904399007b2b37d2847629e29beba",
+  "toolchain": {
+    "node": "v22.12.0"
+  }
+}
