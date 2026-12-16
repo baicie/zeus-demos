@@ -3,16 +3,16 @@
   "products": [
     "ai-workbench"
   ],
-  "coreCommit": "c508b035b0bad86d0a587755c36778937608a1ee",
-  "uiCommit": "56ae16497e242dc93e09cdd25598af5c787fb1da",
-  "version": "0.2.0-rc.8",
-  "builtAt": "2026-12-02T05:43:00.628Z",
-  "artifactDigest": "sha256:0b376886007c8005c2808624b146645679cd03204ed402074f2504b160102f11",
+  "coreCommit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
+  "uiCommit": "77332e937379e6e8ffa0e4e232644f0ea6d8767c",
+  "version": "0.2.0-rc.12",
+  "builtAt": "2026-12-16T14:13:10.666Z",
+  "artifactDigest": "sha256:2387fa51d52c6b861beae897da9dbc2233476eaa2f44156ae4bfa99911c3fe35",
   "files": [
     {
-      "path": "assets/index-1ecqerMW.js",
-      "sha256": "ea4fb6edadc9b5353cd1fa2f449cdfaa2d8a8c0e74ada30d1d13238af97d221b",
-      "bytes": 202155
+      "path": "ai-demo-recording.json",
+      "sha256": "6b6b737d486a4574ea52a6efbad653c18f82de3988c207bee8a0c0f4541614f8",
+      "bytes": 4368
     },
     {
       "path": "assets/index-BYEsK0YD.css",
@@ -20,28 +20,35 @@
       "bytes": 35568
     },
     {
+      "path": "assets/index-C9Tn-nMq.js",
+      "sha256": "338868d9387f112d7d4cf8344be2dded99d60a487eebf35519118b66b0897101",
+      "bytes": 202161
+    },
+    {
       "path": "index.html",
-      "sha256": "6a0b642598fc1a39c86480aa60ba5a6fe693751275d12abedb496e4272f53cb7",
+      "sha256": "ee8dc39416ab0e9521f457126ac341ace30fb84eadfa8e5122c53ac856de978b",
       "bytes": 526
     }
   ],
   "product": "ai-workbench",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "2695c83f45fec04c353fd50ef226e27dbcfc7f99"
+    "commit": "fe9c857d5162b4e85ae2e4d559f0b02567928f7d"
   },
   "core": {
-    "version": "0.2.0-rc.8",
-    "commit": "c508b035b0bad86d0a587755c36778937608a1ee",
-    "tag": "v0.2.0-rc.8"
+    "version": "0.2.0-rc.12",
+    "commit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
+    "tag": "candidate"
   },
   "ui": {
-    "version": "0.2.0-rc.8",
-    "commit": "56ae16497e242dc93e09cdd25598af5c787fb1da",
-    "tag": "v0.2.0-rc.8"
+    "version": "0.2.0-rc.13",
+    "commit": "77332e937379e6e8ffa0e4e232644f0ea6d8767c",
+    "tag": "candidate"
   },
-  "lockfileSha256": "0af7752991d06233a2b067356aa1d83767b904399007b2b37d2847629e29beba",
+  "lockfileSha256": "4a8340fb4ad691fb9477a61a07371c37ed771b6f5eab66e4e650f3d9813da894",
+  "sourceMode": "candidate",
+  "candidateId": "sha256:cb73fe1462b35c3ce01cc0c345d4887ca6c585aa877650c10c275037064eac02",
   "toolchain": {
-    "node": "v24.18.0"
+    "node": "v24.16.0"
   }
 }
