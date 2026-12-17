@@ -7,7 +7,7 @@
   "coreCommit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
   "uiCommit": null,
   "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-17T03:15:49.861Z",
+  "builtAt": "2026-12-17T03:31:38.420Z",
   "artifactDigest": "sha256:96541fcbc4bfd3426e15a05e712725b05a85978e7479cbe92a6cdef696c95246",
   "files": [
     {
@@ -119,7 +119,7 @@
   "product": "playground",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "a90ba6c9a8001da861c3fbab7b8a7762346dd1fb"
+    "commit": "fc5c2d7990072756746b610fe5743d2f7554acb2"
   },
   "core": {
     "version": "0.2.0-rc.12",
@@ -127,9 +127,9 @@
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "0ae292118ca7a5b5265fdc58628e9bd0f79b9ab09169a93a3051c0cc450a5702",
+  "lockfileSha256": "d644633a222a67da5e5d5eabed7624cff1a8bb09125141a828daf5c63fc072ad",
   "sourceMode": "candidate",
-  "candidateId": "sha256:e43b6226c54f672ced567a8d06596cfb6a24576db821cef6e7f861019a255b09",
+  "candidateId": "sha256:5125b2dc62083703ebbca7f50092ab1c5319d10b29d5ba50a9fd4137de350107",
   "toolchain": {
     "node": "v24.16.0"
   }
