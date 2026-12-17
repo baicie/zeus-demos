@@ -4,11 +4,11 @@
     "native-lab",
     "webc-studio"
   ],
-  "coreCommit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
+  "coreCommit": "4e4fc60039f097161e55e1e723e8896181a4902c",
   "uiCommit": null,
   "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-17T05:39:23.532Z",
-  "artifactDigest": "sha256:96541fcbc4bfd3426e15a05e712725b05a85978e7479cbe92a6cdef696c95246",
+  "builtAt": "2026-12-17T10:48:04.581Z",
+  "artifactDigest": "sha256:f809d1473dff68cc82d6df228a65249dbe4b8b7314c54f2455fdee63ad3f423a",
   "files": [
     {
       "path": "assets/babel-B9CkjCoO.js",
@@ -41,8 +41,8 @@
       "bytes": 1878
     },
     {
-      "path": "assets/main-7O_JdaeX.js",
-      "sha256": "f0249bbedc84553e1dc8ddf66d8e15649c0b249e61f6550f13ec8f4d88f882be",
+      "path": "assets/main-Bisi-rHv.js",
+      "sha256": "a339379212f6ea834f7284e7dbe8e21c52a370a9be810b5e17852e00dbf14096",
       "bytes": 141465
     },
     {
@@ -51,8 +51,8 @@
       "bytes": 19258
     },
     {
-      "path": "assets/playground-engine.esm-bundler-D5YTO-A7.js",
-      "sha256": "8c7b7d6e40af57f51d85d5aea103077875904b02c3c9c6dc4a7671a6087988d9",
+      "path": "assets/playground-engine.esm-bundler-BrdcyarR.js",
+      "sha256": "8102e1081317df18570eef990bd5de66837d32e89f2ff564a80c864fa7834186",
       "bytes": 457692
     },
     {
@@ -66,8 +66,8 @@
       "bytes": 89733
     },
     {
-      "path": "assets/sandbox-dOFKYpK1.js",
-      "sha256": "d32aeb76ceab4bb2ae03b505b3df849c35cd65d02f8ccaa5e15e5cec754d5e4b",
+      "path": "assets/sandbox-D1Mr3vgq.js",
+      "sha256": "96b65dbd872b7f061843ee11525946cd22ffbd0388149b07b34dca97d6ba89b6",
       "bytes": 108510
     },
     {
@@ -102,34 +102,34 @@
     },
     {
       "path": "index.html",
-      "sha256": "9fa3d4c4ff8ff7f3ce6daa8c02b281ad134a20734b5897613d4734cf6fde0a4b",
+      "sha256": "3bf27e7a86751749ee0624880a11697d754e022368a2add4d56bbdc3cee3e785",
       "bytes": 1832
     },
     {
       "path": "sandbox.html",
-      "sha256": "e4520bf43177a18abcd8f001082ea66083222722f630c935b767127023b11dd4",
+      "sha256": "311ee115a9febe69afcded04baf9d2c03170dfeb52f96a18a47c9d5e665bc5f2",
       "bytes": 1243
     },
     {
       "path": "webc.html",
-      "sha256": "64ecb1a69344dbd0e06eea960beeabc7067286ec20a5f584381030e1c59d4b3a",
+      "sha256": "675ce52946a4bbaacde300a8d005377e98af46ea008de4e6ee2e6f2523ddf70a",
       "bytes": 1828
     }
   ],
   "product": "playground",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "2335cb08d160b206e667ccee9e6b5889256ee6f4"
+    "commit": "3d31e0a83cbb5f884ecf77293a71ee04bdf8e1e1"
   },
   "core": {
     "version": "0.2.0-rc.12",
-    "commit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
+    "commit": "4e4fc60039f097161e55e1e723e8896181a4902c",
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "0ae292118ca7a5b5265fdc58628e9bd0f79b9ab09169a93a3051c0cc450a5702",
+  "lockfileSha256": "8b8c1fe4ce266c31ddbfad1ee7d950588380c04cd6c86b15c41d50d96596a2c6",
   "sourceMode": "candidate",
-  "candidateId": "sha256:a9e2248c3407da724b260e57f531674c95eaedfb3b6756795bacaf7d4933ceb3",
+  "candidateId": "sha256:19300d7eba4507f41c807a3e9fe0c13e9532c7e24b5bf1ed833664ff07b6bc73",
   "toolchain": {
     "node": "v24.16.0"
   }
