@@ -6,13 +6,13 @@
   "coreCommit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
   "uiCommit": "77332e937379e6e8ffa0e4e232644f0ea6d8767c",
   "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-16T14:13:12.128Z",
-  "artifactDigest": "sha256:95b61aaa8adf86f3f585189649e9b0555ade3383a533ea4cbce8cbbcda337dd5",
+  "builtAt": "2026-12-17T03:08:21.934Z",
+  "artifactDigest": "sha256:f890ce0dbd1fd01c73345a998b16e05b80102fef9324a81fec596d5b8fe7976f",
   "files": [
     {
       "path": "404.html",
-      "sha256": "2fe34e89ca1de51d5507e085fa9999383f19fde2a91a62c65de0e136130811cc",
-      "bytes": 593
+      "sha256": "0230e7266226a26d8898dc7ed30d318d473d5eb1b53a8c26dc70ffdcf367f354",
+      "bytes": 674
     },
     {
       "path": "assets/audit-CXc477Ry.js",
@@ -351,19 +351,24 @@
     },
     {
       "path": "demo-snapshot.json",
-      "sha256": "893e35d3a51e7f49d4b25ef468b3d8be276e88a5a3245472039585270f12fcd9",
+      "sha256": "c47c046a34de0cf6f3f31a7db39902045399cb05a56786e93cb6e9ae301f4947",
       "bytes": 2401
     },
     {
+      "path": "favicon.ico",
+      "sha256": "07ff3c957be0f989739fb88ce81511c826a6e28e797b29033c818787479aad2e",
+      "bytes": 1300
+    },
+    {
       "path": "index.html",
-      "sha256": "2fe34e89ca1de51d5507e085fa9999383f19fde2a91a62c65de0e136130811cc",
-      "bytes": 593
+      "sha256": "0230e7266226a26d8898dc7ed30d318d473d5eb1b53a8c26dc70ffdcf367f354",
+      "bytes": 674
     }
   ],
   "product": "admin",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "fe9c857d5162b4e85ae2e4d559f0b02567928f7d"
+    "commit": "d4d33332e0c36ac9186a803294fa3c1324874dad"
   },
   "core": {
     "version": "0.2.0-rc.12",
@@ -377,7 +382,7 @@
   },
   "lockfileSha256": "39822ef9af0ad77903a0a2483d3eaead322deee36b7f3a452832a197d6474083",
   "sourceMode": "candidate",
-  "candidateId": "sha256:f153c372a020dad9003cf3e2ec2c7554d435b86a335d41029daa6a06cecc8d22",
+  "candidateId": "sha256:152ae7cadcfcc7fadf3f72a05b1a23c078b49a30dd3bcaf2d7bd401605448771",
   "toolchain": {
     "node": "v24.16.0"
   }
