@@ -7,8 +7,8 @@
   "coreCommit": "d916f2229e6a159c3d70763edd2a9c6f904a163f",
   "uiCommit": null,
   "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-17T03:08:19.607Z",
-  "artifactDigest": "sha256:733c05f4009be81f9d3cceaa26c02da374dab15bb06b1842b40e3006d57b09c7",
+  "builtAt": "2026-12-17T03:15:49.861Z",
+  "artifactDigest": "sha256:96541fcbc4bfd3426e15a05e712725b05a85978e7479cbe92a6cdef696c95246",
   "files": [
     {
       "path": "assets/babel-B9CkjCoO.js",
@@ -91,14 +91,19 @@
       "bytes": 1551706
     },
     {
+      "path": "favicon.svg",
+      "sha256": "38e71c4ab2245b395b66b84e8afa7a1db9ffc12cdb7fb697e063caa1a6525537",
+      "bytes": 219
+    },
+    {
       "path": "host.html",
-      "sha256": "96d2e34b5d5ead77c101b53d3e33688991db10c9eb4e8620550c754af8ec918a",
-      "bytes": 819
+      "sha256": "95881c76213059f72b2d9a8b1594506af242d2e2967be31fb7b310997aea7348",
+      "bytes": 906
     },
     {
       "path": "index.html",
-      "sha256": "e8a8079ca83256616433751fb96ac7ba39c6b68f0d6db46602b258a68c17004b",
-      "bytes": 1745
+      "sha256": "9fa3d4c4ff8ff7f3ce6daa8c02b281ad134a20734b5897613d4734cf6fde0a4b",
+      "bytes": 1832
     },
     {
       "path": "sandbox.html",
@@ -107,14 +112,14 @@
     },
     {
       "path": "webc.html",
-      "sha256": "11116f425e88e32be306fe3e2f4f1aa3ee3fbea1b0c30b100ec13dee2f0db147",
-      "bytes": 1741
+      "sha256": "64ecb1a69344dbd0e06eea960beeabc7067286ec20a5f584381030e1c59d4b3a",
+      "bytes": 1828
     }
   ],
   "product": "playground",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "d4d33332e0c36ac9186a803294fa3c1324874dad"
+    "commit": "a90ba6c9a8001da861c3fbab7b8a7762346dd1fb"
   },
   "core": {
     "version": "0.2.0-rc.12",
@@ -124,7 +129,7 @@
   "ui": null,
   "lockfileSha256": "0ae292118ca7a5b5265fdc58628e9bd0f79b9ab09169a93a3051c0cc450a5702",
   "sourceMode": "candidate",
-  "candidateId": "sha256:e0c29c55ae814b705c2235af8ba4e4672485d5d883b4bc2b0240268537494d0b",
+  "candidateId": "sha256:e43b6226c54f672ced567a8d06596cfb6a24576db821cef6e7f861019a255b09",
   "toolchain": {
     "node": "v24.16.0"
   }
