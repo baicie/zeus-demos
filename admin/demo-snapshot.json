@@ -1,7 +1,7 @@
 {
   "schema": "zeus.admin-demo/v1",
-  "generatedAt": "2026-12-18T04:13:07.317Z",
-  "coreCommit": "f938b50c9c3cb9efbb327020d57bbd6ef038c423",
+  "generatedAt": "2026-12-18T04:49:11.254Z",
+  "coreCommit": "8f66711b3d657a660d28fc8f4ae78fc7bdac020b",
   "session": {
     "user": {
       "id": "ada",
@@ -89,7 +89,7 @@
       "target": "ada",
       "outcome": "success",
       "detail": null,
-      "created_at": "2026-12-18T04:13:07.311Z"
+      "created_at": "2026-12-18T04:49:11.243Z"
     },
     {
       "id": 1,
@@ -98,7 +98,7 @@
       "target": "database",
       "outcome": "success",
       "detail": "initial demo data",
-      "created_at": "2026-12-18T04:13:06.947Z"
+      "created_at": "2026-12-18T04:49:10.682Z"
     }
   ],
   "settings": {
