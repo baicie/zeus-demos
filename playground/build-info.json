@@ -7,7 +7,7 @@
   "coreCommit": "8f66711b3d657a660d28fc8f4ae78fc7bdac020b",
   "uiCommit": null,
   "version": "0.2.0-rc.15",
-  "builtAt": "2026-12-18T04:49:08.330Z",
+  "builtAt": "2026-12-18T06:05:05.848Z",
   "artifactDigest": "sha256:f5cb50b245e07b569dfff231164a400ab01f0d4a59762a8e8250d27e8c5b4382",
   "files": [
     {
@@ -127,9 +127,9 @@
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "34c16d6f0c9d39b6f8ba3cd242137547a98fb0c53cee6220705a11438b38164f",
+  "lockfileSha256": "3e8baea904185f0a15f756c633e5a72760b93c2f3af5d896acc71d0dacfcd785",
   "sourceMode": "candidate",
-  "candidateId": "sha256:3fd813819ba94924db20c39bed19e22522b9769c7610c27593cbb424a0570416",
+  "candidateId": "sha256:5e4aabaf8f06d0a051ba54b335767ae96cdcec1b511e2ab279facb56dbd3b80c",
   "toolchain": {
     "node": "v24.16.0"
   }
