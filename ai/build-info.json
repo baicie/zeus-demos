@@ -3,15 +3,15 @@
   "products": [
     "ai-workbench"
   ],
-  "coreCommit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
+  "coreCommit": "f938b50c9c3cb9efbb327020d57bbd6ef038c423",
   "uiCommit": "595f12edf5c3687e9bd7c33649ecb45afb56947b",
-  "version": "0.2.0-rc.13",
-  "builtAt": "2026-12-18T03:55:36.099Z",
-  "artifactDigest": "sha256:9d214a365f4d2ab9f2cd624669263dff0c6e70068eac1e66c88b1b4e447962af",
+  "version": "0.2.0-rc.14",
+  "builtAt": "2026-12-18T04:13:02.185Z",
+  "artifactDigest": "sha256:81c4649c2d30c176d4de9102c745678ec46ddc71b81b24fb5c40aa31b5d529dc",
   "files": [
     {
       "path": "ai-demo-recording.json",
-      "sha256": "86456eeb967b87060138c08fdbef4ec0a1f1bfd9b8307e5849f485d68a32c3d3",
+      "sha256": "e45fbe44d747cc3e71d9d49673ee92d3d7435530626780437c172f5f526a983a",
       "bytes": 4368
     },
     {
@@ -36,8 +36,8 @@
     "commit": "60ad889ea2e0264550d3201b66658625e2e993a8"
   },
   "core": {
-    "version": "0.2.0-rc.13",
-    "commit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
+    "version": "0.2.0-rc.14",
+    "commit": "f938b50c9c3cb9efbb327020d57bbd6ef038c423",
     "tag": "candidate"
   },
   "ui": {
@@ -45,9 +45,9 @@
     "commit": "595f12edf5c3687e9bd7c33649ecb45afb56947b",
     "tag": "candidate"
   },
-  "lockfileSha256": "829c399cf2e2dd6038954e070b3396425490f4729b74cba2636b68136a527fa6",
+  "lockfileSha256": "b5ff6ab3835ffbb89e6b3614ad2ac3cacaba619155eb74e218c98f9072ac4d16",
   "sourceMode": "candidate",
-  "candidateId": "sha256:2cedade6dc89a96aa769342241394718430dc3fa29545c91458fb7ea3c629a95",
+  "candidateId": "sha256:f589cb0fb0570167b94490cc0377ed6e0825c8c94851b5fcca51606684e8d044",
   "toolchain": {
     "node": "v24.16.0"
   }

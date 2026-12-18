@@ -4,11 +4,11 @@
     "native-lab",
     "webc-studio"
   ],
-  "coreCommit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
+  "coreCommit": "f938b50c9c3cb9efbb327020d57bbd6ef038c423",
   "uiCommit": null,
-  "version": "0.2.0-rc.13",
-  "builtAt": "2026-12-18T03:55:33.177Z",
-  "artifactDigest": "sha256:c428e507db545cd7e8418e9b463964fdeda88fcc63e632e309045809fcdd68df",
+  "version": "0.2.0-rc.14",
+  "builtAt": "2026-12-18T04:13:06.801Z",
+  "artifactDigest": "sha256:0df5f3a9815ec2a817c88d6983240c780741a6cbfcf11afcd9cef31ea9034038",
   "files": [
     {
       "path": "assets/babel-B9CkjCoO.js",
@@ -41,8 +41,8 @@
       "bytes": 1878
     },
     {
-      "path": "assets/main-DBVDf8IB.js",
-      "sha256": "d42a58bd5f4334e4d2f6349dac290366a00978f13a8d7801d0a7ffcfcd17088b",
+      "path": "assets/main-BQXN3UDc.js",
+      "sha256": "3d3e2f335a58befa0a73a2b8238023ba4d4d7c74b6e4ee9eab11e259e7488809",
       "bytes": 141465
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "119ad1f6188aafef9436fe99a6ffd48a499ed1d3e65cd8ee6b1117cd4c4eadb2",
+      "sha256": "35ca0692ff2c08de17673a89dc51e040fdcfb898287ce486301e581fe3611431",
       "bytes": 1832
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "path": "webc.html",
-      "sha256": "ba1a540f17d44b52a4f10cc24f0c926665547cfea83530b236d8abc36ad252bd",
+      "sha256": "758ec499e928e7884e6dbe472aac4f279f4e96442b4850d0b57added0969a4e2",
       "bytes": 1828
     }
   ],
@@ -122,14 +122,14 @@
     "commit": "60ad889ea2e0264550d3201b66658625e2e993a8"
   },
   "core": {
-    "version": "0.2.0-rc.13",
-    "commit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
+    "version": "0.2.0-rc.14",
+    "commit": "f938b50c9c3cb9efbb327020d57bbd6ef038c423",
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "dc1a702f9eb190f436b694f0553bc81750c355425e8eac4d8056057aa2c9b207",
+  "lockfileSha256": "8ce3e59e033e9c4e3e02ca383d79bacd3e294664a13f9b33b5b2297a997f8f75",
   "sourceMode": "candidate",
-  "candidateId": "sha256:b410f389a4b6a0ee9892cb97e88e536400f78cd09c07cfe0ac9db311080cbf55",
+  "candidateId": "sha256:4274d73d9403cbf3e5d53c0c02f4411a8b54d6802d1af2f12bf166b248a198bb",
   "toolchain": {
     "node": "v24.16.0"
   }
