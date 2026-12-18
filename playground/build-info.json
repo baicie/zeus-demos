@@ -4,11 +4,11 @@
     "native-lab",
     "webc-studio"
   ],
-  "coreCommit": "4e4fc60039f097161e55e1e723e8896181a4902c",
+  "coreCommit": "678b8c2ea28af5699706ba4c645187bdf3d22aed",
   "uiCommit": null,
-  "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-17T10:48:04.581Z",
-  "artifactDigest": "sha256:f809d1473dff68cc82d6df228a65249dbe4b8b7314c54f2455fdee63ad3f423a",
+  "version": "0.2.0-rc.13",
+  "builtAt": "2026-12-18T03:09:11.252Z",
+  "artifactDigest": "sha256:c428e507db545cd7e8418e9b463964fdeda88fcc63e632e309045809fcdd68df",
   "files": [
     {
       "path": "assets/babel-B9CkjCoO.js",
@@ -41,8 +41,8 @@
       "bytes": 1878
     },
     {
-      "path": "assets/main-Bisi-rHv.js",
-      "sha256": "a339379212f6ea834f7284e7dbe8e21c52a370a9be810b5e17852e00dbf14096",
+      "path": "assets/main-DBVDf8IB.js",
+      "sha256": "d42a58bd5f4334e4d2f6349dac290366a00978f13a8d7801d0a7ffcfcd17088b",
       "bytes": 141465
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "3bf27e7a86751749ee0624880a11697d754e022368a2add4d56bbdc3cee3e785",
+      "sha256": "119ad1f6188aafef9436fe99a6ffd48a499ed1d3e65cd8ee6b1117cd4c4eadb2",
       "bytes": 1832
     },
     {
@@ -112,24 +112,24 @@
     },
     {
       "path": "webc.html",
-      "sha256": "675ce52946a4bbaacde300a8d005377e98af46ea008de4e6ee2e6f2523ddf70a",
+      "sha256": "ba1a540f17d44b52a4f10cc24f0c926665547cfea83530b236d8abc36ad252bd",
       "bytes": 1828
     }
   ],
   "product": "playground",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "3d31e0a83cbb5f884ecf77293a71ee04bdf8e1e1"
+    "commit": "60ad889ea2e0264550d3201b66658625e2e993a8"
   },
   "core": {
-    "version": "0.2.0-rc.12",
-    "commit": "4e4fc60039f097161e55e1e723e8896181a4902c",
+    "version": "0.2.0-rc.13",
+    "commit": "678b8c2ea28af5699706ba4c645187bdf3d22aed",
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "8b8c1fe4ce266c31ddbfad1ee7d950588380c04cd6c86b15c41d50d96596a2c6",
+  "lockfileSha256": "75f866df3fa5893c8d89c998a7826da9614de8ca5a639d66d8116fc1d2e56295",
   "sourceMode": "candidate",
-  "candidateId": "sha256:19300d7eba4507f41c807a3e9fe0c13e9532c7e24b5bf1ed833664ff07b6bc73",
+  "candidateId": "sha256:5be93daf8f017fb2a7c80d9892ff23890cbeb55765805e1c41074245dcdfb6e5",
   "toolchain": {
     "node": "v24.16.0"
   }

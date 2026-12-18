@@ -3,15 +3,15 @@
   "products": [
     "ai-workbench"
   ],
-  "coreCommit": "4e4fc60039f097161e55e1e723e8896181a4902c",
+  "coreCommit": "678b8c2ea28af5699706ba4c645187bdf3d22aed",
   "uiCommit": "595f12edf5c3687e9bd7c33649ecb45afb56947b",
-  "version": "0.2.0-rc.12",
-  "builtAt": "2026-12-17T10:46:10.407Z",
-  "artifactDigest": "sha256:2bb8e368f246abc8f3499282ff56de5568b15dab18a637340c9080eaedee601d",
+  "version": "0.2.0-rc.13",
+  "builtAt": "2026-12-18T03:09:06.519Z",
+  "artifactDigest": "sha256:6867e9b44afa69e826cd1652673778dd5d5afca1d7fe9bec1e40a0fe93ffed43",
   "files": [
     {
       "path": "ai-demo-recording.json",
-      "sha256": "a59b22b657b9f5d5c5ff89ad2ed54a311c053db4e07c3a8e53bbe1460627e7c5",
+      "sha256": "0cbe93657bd7df3fedb2f0926eda522d7ebbbfd63b2ed4d62bc0e39a456b2795",
       "bytes": 4368
     },
     {
@@ -33,11 +33,11 @@
   "product": "ai-workbench",
   "app": {
     "repository": "baicie/zeus-ecosystem",
-    "commit": "3d31e0a83cbb5f884ecf77293a71ee04bdf8e1e1"
+    "commit": "60ad889ea2e0264550d3201b66658625e2e993a8"
   },
   "core": {
-    "version": "0.2.0-rc.12",
-    "commit": "4e4fc60039f097161e55e1e723e8896181a4902c",
+    "version": "0.2.0-rc.13",
+    "commit": "678b8c2ea28af5699706ba4c645187bdf3d22aed",
     "tag": "candidate"
   },
   "ui": {
@@ -45,9 +45,9 @@
     "commit": "595f12edf5c3687e9bd7c33649ecb45afb56947b",
     "tag": "candidate"
   },
-  "lockfileSha256": "3ebcc88b1fb817e3a51e724136b0dd6ec3939d048083e62576cf65625319e0af",
+  "lockfileSha256": "b37d6110f81ef176c058387f9ec4ae729ef63e4d490ceda3eb4e39551e488b4a",
   "sourceMode": "candidate",
-  "candidateId": "sha256:ae9b23659188478400a10619564e9b12b1bd2a59d3596d41fc6d57599c46834a",
+  "candidateId": "sha256:426ffb13f8dfb71fc9f1791b1731bfc8adf157164062eff7bb00ce1e90c4159c",
   "toolchain": {
     "node": "v24.16.0"
   }
