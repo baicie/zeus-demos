@@ -1,8 +1,8 @@
 {
   "schema": "zeus.ai-demo/v1",
-  "generatedAt": "2026-12-18T03:36:35.614Z",
+  "generatedAt": "2026-12-18T03:55:35.399Z",
   "uiCommit": "595f12edf5c3687e9bd7c33649ecb45afb56947b",
-  "coreCommit": "af5b50dc1fa2a29ae13202d959d1e99e60e50a5c",
+  "coreCommit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
   "streamId": "reference",
   "events": [
     {
@@ -50,7 +50,7 @@
           ],
           "status": "complete",
           "revision": 1,
-          "createdAt": "2026-12-18T03:36:35.589Z"
+          "createdAt": "2026-12-18T03:55:35.367Z"
         }
       },
       "occurredAt": "2026-01-01T00:00:02.000Z"
@@ -62,16 +62,16 @@
       "eventId": "evt-reference-3",
       "entity": {
         "kind": "execution",
-        "id": "execution-d408c4a7-d0cc-4942-85a8-3f0093be6f2c"
+        "id": "execution-dd94b27e-a98b-4f50-8ed1-a74de073a289"
       },
       "type": "execution.started",
       "payload": {
         "execution": {
-          "id": "execution-d408c4a7-d0cc-4942-85a8-3f0093be6f2c",
+          "id": "execution-dd94b27e-a98b-4f50-8ed1-a74de073a289",
           "kind": "agent",
           "workspaceId": "reference",
           "status": "awaiting-approval",
-          "createdAt": "2026-12-18T03:36:35.599Z",
+          "createdAt": "2026-12-18T03:55:35.378Z",
           "revision": 1,
           "activeStepIds": []
         }
@@ -85,13 +85,13 @@
       "eventId": "evt-reference-4",
       "entity": {
         "kind": "approval",
-        "id": "approval-bede58ee-858a-4f47-813f-24da43644c90"
+        "id": "approval-304b1606-14ab-47e8-9e61-4c752cff4e17"
       },
       "type": "approval.requested",
       "payload": {
         "approval": {
-          "id": "approval-bede58ee-858a-4f47-813f-24da43644c90",
-          "executionId": "execution-d408c4a7-d0cc-4942-85a8-3f0093be6f2c",
+          "id": "approval-304b1606-14ab-47e8-9e61-4c752cff4e17",
+          "executionId": "execution-dd94b27e-a98b-4f50-8ed1-a74de073a289",
           "title": "Apply workspace changes",
           "summary": "Write 1 file(s) under reference",
           "operation": {
@@ -113,13 +113,13 @@
       "eventId": "evt-reference-5",
       "entity": {
         "kind": "changeset",
-        "id": "changeset-approval-bede58ee-858a-4f47-813f-24da43644c90"
+        "id": "changeset-approval-304b1606-14ab-47e8-9e61-4c752cff4e17"
       },
       "type": "changeset.updated",
       "payload": {
         "changeset": {
-          "id": "changeset-approval-bede58ee-858a-4f47-813f-24da43644c90",
-          "executionId": "execution-d408c4a7-d0cc-4942-85a8-3f0093be6f2c",
+          "id": "changeset-approval-304b1606-14ab-47e8-9e61-4c752cff4e17",
+          "executionId": "execution-dd94b27e-a98b-4f50-8ed1-a74de073a289",
           "workspaceId": "reference",
           "baseRevision": "workspace-head",
           "files": [
@@ -127,7 +127,7 @@
               "path": "notes/workbench.txt",
               "status": "added",
               "diffAsset": {
-                "id": "approval-bede58ee-858a-4f47-813f-24da43644c90-diff-0",
+                "id": "approval-304b1606-14ab-47e8-9e61-4c752cff4e17-diff-0",
                 "mimeType": "text/x-diff; charset=utf-8",
                 "size": 103
               },
@@ -145,6 +145,6 @@
     }
   ],
   "assets": {
-    "approval-bede58ee-858a-4f47-813f-24da43644c90-diff-0": "--- a/notes/workbench.txt\n+++ b/notes/workbench.txt\n@@ -1,0 +1,1 @@\n+Zeus AI Workbench demo workspace.\n"
+    "approval-304b1606-14ab-47e8-9e61-4c752cff4e17-diff-0": "--- a/notes/workbench.txt\n+++ b/notes/workbench.txt\n@@ -1,0 +1,1 @@\n+Zeus AI Workbench demo workspace.\n"
   }
 }

@@ -4,10 +4,10 @@
     "native-lab",
     "webc-studio"
   ],
-  "coreCommit": "af5b50dc1fa2a29ae13202d959d1e99e60e50a5c",
+  "coreCommit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
   "uiCommit": null,
   "version": "0.2.0-rc.13",
-  "builtAt": "2026-12-18T03:36:17.139Z",
+  "builtAt": "2026-12-18T03:55:33.177Z",
   "artifactDigest": "sha256:c428e507db545cd7e8418e9b463964fdeda88fcc63e632e309045809fcdd68df",
   "files": [
     {
@@ -123,13 +123,13 @@
   },
   "core": {
     "version": "0.2.0-rc.13",
-    "commit": "af5b50dc1fa2a29ae13202d959d1e99e60e50a5c",
+    "commit": "ac84ccafe38c26e0c8e5ff1088ce54f0ff8a5a0f",
     "tag": "candidate"
   },
   "ui": null,
-  "lockfileSha256": "fad0e58295be864d0f229ada0b9e0b250f52d024dc2e282f7bd28ba8ffda5883",
+  "lockfileSha256": "dc1a702f9eb190f436b694f0553bc81750c355425e8eac4d8056057aa2c9b207",
   "sourceMode": "candidate",
-  "candidateId": "sha256:c6b89e374f54e2004f0c935d4df5083cacc69e235814e9309a97c5cbe972986f",
+  "candidateId": "sha256:b410f389a4b6a0ee9892cb97e88e536400f78cd09c07cfe0ac9db311080cbf55",
   "toolchain": {
     "node": "v24.16.0"
   }
